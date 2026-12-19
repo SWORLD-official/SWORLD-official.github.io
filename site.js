@@ -122,6 +122,8 @@
     }
     function start() {
       if (reduceMotion || slides.length < 2) return;
+      /* 포인터가 캐러셀 위에 머무는 동안에는 자동 넘김을 재개하지 않는다 */
+      if (carousel.matches && carousel.matches(':hover')) return;
       stop();
       timer = window.setInterval(function () { next(false); }, DELAY);
     }
