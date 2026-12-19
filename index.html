@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="ko" data-wide>
+<html lang="ko">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
@@ -9,27 +9,97 @@
   <meta name="description" content="한국의 곡선을 검의 직선으로 — 한국 전통병장기 검을 현대적인 예술로 재해석하는 검무 퍼포먼스·교육 브랜드 SWORLD(스월드)." />
   <link rel="stylesheet" href="styles.css" />
 </head>
-<body>
-  <header class="topbar">
-    <div class="container topbar-inner">
-      <a href="index.html" class="brand-mark" aria-label="SWORLD 홈">
-        <span class="brand-dot"></span>
-        <span>SWORLD</span>
-      </a>
-      <nav class="nav-links" aria-label="주요 메뉴">
-        <a href="classes.html">수업 안내</a>
-        <a href="works.html">공연·방송</a>
-        <a href="team.html">사람들</a>
-        <a href="contact.html" class="nav-cta">문의하기</a>
-      </nav>
-    </div>
+<body class="has-sidebar page-home">
+  <!-- 모바일 상단 바 -->
+  <header class="mobile-bar">
+    <a href="index.html" class="brand-mark" aria-label="SWORLD 홈">
+      <span class="brand-dot"></span>
+      <span>SWORLD</span>
+    </a>
+    <button type="button" class="menu-toggle" id="menu-toggle" aria-controls="site-sidebar" aria-expanded="false" aria-label="메뉴 열기">
+      <span class="menu-toggle-bars" aria-hidden="true"><i></i><i></i><i></i></span>
+    </button>
   </header>
+
+  <!-- 모바일 드로어 배경 -->
+  <div class="sidebar-scrim" id="sidebar-scrim" aria-hidden="true"></div>
+
+  <!-- 왼쪽 고정 사이드바 (모바일에서는 슬라이드 드로어) -->
+  <aside class="sidebar" id="site-sidebar" aria-label="사이트 메뉴">
+    <div class="sidebar-top">
+      <a href="index.html" class="sidebar-logo" aria-label="SWORLD 홈">
+        <span class="sidebar-logo-mark"><span class="brand-dot"></span><span>SWORLD</span></span>
+        <span class="sidebar-logo-sub">검무 퍼포먼스 · 아카데미</span>
+      </a>
+      <button type="button" class="sidebar-close" id="sidebar-close" aria-label="메뉴 닫기">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>
+      </button>
+    </div>
+
+    <div class="sidebar-label">MENU</div>
+    <nav class="side-nav" aria-label="주요 메뉴">
+      <a class="side-link side-link-home active" href="index.html" aria-current="page">HOME</a>
+      <div class="side-group">
+        <div class="side-row">
+          <a class="side-link" href="classes.html">수업 안내</a>
+          <button type="button" class="side-toggle" aria-expanded="false" aria-controls="sub-classes" aria-label="수업 안내 하위 메뉴 열기/닫기"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>
+        </div>
+        <ul class="side-sub" id="sub-classes">
+          <li><a href="classes.html#oneday">원데이 클래스</a></li>
+          <li><a href="classes.html#regular">정규·작품반</a></li>
+          <li><a href="classes.html#action">액션·베기</a></li>
+          <li><a href="classes.html#private">개인레슨</a></li>
+        </ul>
+      </div>
+      <div class="side-group">
+        <div class="side-row">
+          <a class="side-link" href="works.html">공연·방송</a>
+          <button type="button" class="side-toggle" aria-expanded="false" aria-controls="sub-works" aria-label="공연·방송 하위 메뉴 열기/닫기"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>
+        </div>
+        <ul class="side-sub" id="sub-works">
+          <li><a href="works.html#official">공식행사</a></li>
+          <li><a href="works.html#corp">기업협업</a></li>
+          <li><a href="works.html#history">출연 이력</a></li>
+        </ul>
+      </div>
+      <div class="side-group">
+        <div class="side-row">
+          <a class="side-link" href="team.html">사람들</a>
+          <button type="button" class="side-toggle" aria-expanded="false" aria-controls="sub-team" aria-label="사람들 하위 메뉴 열기/닫기"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>
+        </div>
+        <ul class="side-sub" id="sub-team">
+          <li><a href="team.html#leaders">강사진</a></li>
+          <li><a href="team.html#performers">공연단원</a></li>
+        </ul>
+      </div>
+      <div class="side-group">
+        <div class="side-row">
+          <a class="side-link" href="news.html">공지·Q&A</a>
+          <button type="button" class="side-toggle" aria-expanded="false" aria-controls="sub-news" aria-label="공지·Q&A 하위 메뉴 열기/닫기"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>
+        </div>
+        <ul class="side-sub" id="sub-news">
+          <li><a href="news.html#notices">공지사항</a></li>
+          <li><a href="news.html#faq">자주 묻는 질문</a></li>
+        </ul>
+      </div>
+      <a class="side-link" href="contact.html">문의하기</a>
+    </nav>
+
+    <div class="sidebar-foot">
+      <a class="btn btn-kakao side-cta" href="https://booking.kakao.com/detail/ticketStore/33954" target="_blank" rel="noopener">
+        <svg class="kakao-ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3.1c-5.2 0-9.4 3.3-9.4 7.4 0 2.6 1.7 4.9 4.3 6.2l-1 3.6c-.1.4.3.7.6.5l4.3-2.9c.4 0 .8.1 1.2.1 5.2 0 9.4-3.3 9.4-7.5S17.2 3.1 12 3.1Z"/></svg>
+        카카오톡 예약하기
+      </a>
+      <p class="sidebar-meta">서울 목동 · 제주 스튜디오<br />인스타그램 @sworld_class</p>
+    </div>
+  </aside>
+
 
   <main id="top">
     <!-- Hero -->
     <section class="hero">
       <div class="container hero-grid">
-        <div>
+        <div class="hero-copy">
           <p class="eyebrow">한국의 곡선을 검의 직선으로 · SWORLD STUDIO</p>
           <h1>한국의 곡선을,<br /><span class="accent">검의 직선으로.</span></h1>
           <p class="hero-lead">
@@ -42,15 +112,42 @@
             <a href="contact.html" class="btn btn-ghost">공연·레슨 문의</a>
           </div>
         </div>
-        <div class="hero-media">
-          <iframe
-            src="https://www.youtube.com/embed/7fou4oqyJhU?autoplay=1&mute=1&loop=1&playlist=7fou4oqyJhU&playsinline=1&rel=0"
-            title="SWORLD 검무 대표 영상"
-            loading="lazy"
-            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-            allowfullscreen>
-          </iframe>
-          <span class="hero-caption">SWORLD 대표 영상</span>
+
+        <!-- 히어로 화보 슬라이더 -->
+        <div class="hero-carousel" id="hero-carousel" role="region" aria-roledescription="carousel" aria-label="SWORLD 화보 슬라이더">
+          <div class="carousel-stage">
+            <div class="carousel-viewport">
+              <ul class="carousel-track">
+                <li class="carousel-slide pos-hanbok" aria-label="1 / 5">
+                  <img src="sohyeon-hanbok.jpg" alt="한복 차림으로 검을 높이 든 스월드 소현 대표" width="800" height="800" fetchpriority="high" decoding="async" />
+                  <span class="slide-caption"><span class="slide-num">01</span>한복의 선 위로, 검의 궤적</span>
+                </li>
+                <li class="carousel-slide pos-team" aria-label="2 / 5">
+                  <img src="team-group-pose.jpg" alt="야외에서 검을 맞대고 단체 검무를 펼치는 스월드" width="1600" height="900" decoding="async" />
+                  <span class="slide-caption"><span class="slide-num">02</span>야외에서 펼치는 단체 검무</span>
+                </li>
+                <li class="carousel-slide pos-palace" aria-label="3 / 5">
+                  <img src="palace-snow.jpg" alt="눈 내린 궁궐에서 한복을 입고 검을 든 스월드" width="1280" height="1600" decoding="async" />
+                  <span class="slide-caption"><span class="slide-num">03</span>눈 내린 궁궐, 한 장의 검무</span>
+                </li>
+                <li class="carousel-slide pos-action" aria-label="4 / 5">
+                  <img src="sohyeon-action.jpg" alt="두 자루의 검을 엇갈아 든 스월드 소현 대표" width="800" height="800" decoding="async" />
+                  <span class="slide-caption"><span class="slide-num">04</span>두 자루의 검을 엇갈아 들고</span>
+                </li>
+                <li class="carousel-slide pos-class" aria-label="5 / 5">
+                  <img src="class-outdoor-top.jpg" alt="한복을 입고 검을 든 스월드 수업 현장" width="739" height="369" decoding="async" />
+                  <span class="slide-caption"><span class="slide-num">05</span>스월드 검무 클래스</span>
+                </li>
+              </ul>
+            </div>
+            <button type="button" class="carousel-arrow carousel-prev" aria-label="이전 화보">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg>
+            </button>
+            <button type="button" class="carousel-arrow carousel-next" aria-label="다음 화보">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg>
+            </button>
+          </div>
+          <div class="carousel-dots" aria-label="화보 선택"></div>
         </div>
       </div>
     </section>
@@ -105,7 +202,7 @@
     </section>
 
     <!-- Preview Cards -->
-    <section class="section section-last">
+    <section class="section">
       <div class="container">
         <div class="section-head">
           <div class="section-label">EXPLORE</div>
@@ -175,6 +272,104 @@
       </div>
     </section>
 
+    <!-- Notice & Q&A preview -->
+    <section class="section notice-preview">
+      <div class="container">
+        <div class="section-head section-head-row">
+          <div>
+            <div class="section-label">NOTICE · Q&amp;A</div>
+            <h2 class="section-title">공지사항 &amp; Q&amp;A</h2>
+            <p class="section-desc">새 소식과 수업 안내, 자주 묻는 질문을 한곳에서 확인하세요.</p>
+          </div>
+          <a href="news.html" class="btn btn-ghost btn-arrow">공지·Q&amp;A 전체 보기</a>
+        </div>
+
+        <div class="notice-strip">
+          <a class="notice-strip-item" href="news.html#notice-classes">
+            <span class="notice-tag">공지</span>
+            <span class="notice-strip-title">2026년 1월 스월드 검무 클래스 오픈 안내</span>
+            <span class="notice-strip-date">2026.12.19</span>
+          </a>
+          <a class="notice-strip-item" href="news.html#notice-holiday">
+            <span class="notice-tag type-info">안내</span>
+            <span class="notice-strip-title">12월 25일(금) 크리스마스 휴무 안내</span>
+            <span class="notice-strip-date">2026.12.15</span>
+          </a>
+          <a class="notice-strip-item" href="news.html#notice-renewal">
+            <span class="notice-tag type-news">소식</span>
+            <span class="notice-strip-title">SWORLD 공식 홈페이지 리뉴얼 안내</span>
+            <span class="notice-strip-date">2026.12.19</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Film -->
+    <section class="section">
+      <div class="container">
+        <div class="section-head">
+          <div class="section-label">SWORLD FILM</div>
+          <h2 class="section-title">영상으로 만나는 스월드</h2>
+          <p class="section-desc">검의 궤적과 호흡을 대표 영상으로 확인해 보세요.</p>
+        </div>
+        <div class="film-frame">
+          <iframe
+            src="https://www.youtube.com/embed/7fou4oqyJhU?rel=0&playsinline=1"
+            title="SWORLD 검무 대표 영상"
+            loading="lazy"
+            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+            allowfullscreen>
+          </iframe>
+        </div>
+      </div>
+    </section>
+
+    <!-- Photo gallery strip -->
+    <section class="section gallery-section">
+      <div class="container">
+        <div class="section-head">
+          <div class="section-label">GALLERY</div>
+          <h2 class="section-title">스월드 화보</h2>
+          <p class="section-desc">무대 안팎의 순간들.</p>
+        </div>
+      </div>
+      <div class="photo-strip" aria-label="스월드 화보 갤러리" tabindex="0">
+        <figure class="photo-strip-item">
+          <img src="hero.jpg" alt="스튜디오에서 검을 든 스월드 소현 대표" loading="lazy" />
+          <figcaption><span>01</span>스튜디오 화보</figcaption>
+        </figure>
+        <figure class="photo-strip-item">
+          <img src="class-sword.jpg" alt="궁궐에서 검을 뻗은 스월드 검무" loading="lazy" style="object-position: center 45%;" />
+          <figcaption><span>02</span>궁궐의 검무</figcaption>
+        </figure>
+        <figure class="photo-strip-item">
+          <img src="hero-brand.jpg" alt="스튜디오에서 검을 든 스월드 퍼포머" loading="lazy" style="object-position: center 32%;" />
+          <figcaption><span>03</span>퍼포머 소현</figcaption>
+        </figure>
+        <figure class="photo-strip-item">
+          <img src="team-photo.jpg" alt="들판에서 검을 든 스월드 팀 단체사진" loading="lazy" style="object-position: center 45%;" />
+          <figcaption><span>04</span>스월드 팀</figcaption>
+        </figure>
+        <figure class="photo-strip-item">
+          <img src="palace-snow.jpg" alt="눈 내린 궁궐에서 검을 든 스월드" loading="lazy" style="object-position: center 35%;" />
+          <figcaption><span>05</span>눈 내린 궁궐</figcaption>
+        </figure>
+        <figure class="photo-strip-item">
+          <img src="sohyeon-hanbok.jpg" alt="한복 차림으로 검을 높이 든 스월드 소현 대표" loading="lazy" style="object-position: center 35%;" />
+          <figcaption><span>06</span>한복의 선</figcaption>
+        </figure>
+        <figure class="photo-strip-item">
+          <img src="class-foreigner.jpg" alt="실내에서 진행된 외국인 검무 수업" loading="lazy" />
+          <figcaption><span>07</span>외국인 수업</figcaption>
+        </figure>
+        <figure class="photo-strip-item">
+          <img src="team-group-pose.jpg" alt="야외에서 펼치는 스월드 단체 검무" loading="lazy" />
+          <figcaption><span>08</span>야외 단체 검무</figcaption>
+        </figure>
+      </div>
+      <p class="photo-strip-hint">← 카드를 좌우로 넘겨 보세요 →</p>
+    </section>
+
     <!-- Kakao booking -->
     <section class="section section-last booking-band-section">
       <div class="container">
@@ -204,6 +399,7 @@
         <a href="classes.html">수업 안내</a>
         <a href="works.html">공연·방송</a>
         <a href="team.html">사람들</a>
+        <a href="news.html">공지·Q&amp;A</a>
         <a href="contact.html">문의하기</a>
       </nav>
       <div class="footer-meta">© SWORLD (스월드) · 대표 소현 · 서울 목동 · 제주<br />검을 든 순간, 당신의 새로운 세계가 시작된다.</div>
@@ -301,5 +497,20 @@
       });
     })();
   </script>
+
+  <!-- 플로팅 퀵버튼 -->
+  <div class="quick-fab" aria-label="빠른 링크">
+    <a class="fab fab-kakao" href="https://booking.kakao.com/detail/ticketStore/33954" target="_blank" rel="noopener" aria-label="카카오톡 예약하기" title="카카오톡 예약하기">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3.1c-5.2 0-9.4 3.3-9.4 7.4 0 2.6 1.7 4.9 4.3 6.2l-1 3.6c-.1.4.3.7.6.5l4.3-2.9c.4 0 .8.1 1.2.1 5.2 0 9.4-3.3 9.4-7.5S17.2 3.1 12 3.1Z"/></svg>
+    </a>
+    <a class="fab fab-insta" href="https://instagram.com/sworld_class" target="_blank" rel="noopener" aria-label="인스타그램 @sworld_class" title="인스타그램 @sworld_class">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.2" y="3.2" width="17.6" height="17.6" rx="5.2" fill="none" stroke="currentColor" stroke-width="1.9"/><circle cx="12" cy="12" r="4.2" fill="none" stroke="currentColor" stroke-width="1.9"/><circle cx="17.4" cy="6.6" r="1.25" fill="currentColor"/></svg>
+    </a>
+    <a class="fab fab-youtube" href="https://www.youtube.com/results?search_query=%EC%9D%B4%EC%83%81%ED%95%98%EA%B3%A0+%EC%95%84%EB%A6%84%EB%8B%A4%EC%9A%B4+%EA%B2%80%EB%AC%B4%EB%82%98%EB%9D%BC" target="_blank" rel="noopener" aria-label="유튜브 — 이상하고 아름다운 검무나라" title="유튜브 — 이상하고 아름다운 검무나라">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2.4" y="5" width="19.2" height="14" rx="4.2" fill="currentColor"/><path d="M10.1 9.2l5.2 2.8-5.2 2.8z" fill="#ff0000"/></svg>
+    </a>
+  </div>
+
+  <script src="site.js" defer></script>
 </body>
 </html>
