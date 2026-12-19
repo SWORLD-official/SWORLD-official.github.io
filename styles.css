@@ -2200,8 +2200,13 @@ html.drawer-locked body {
   align-items: center;
 }
 
-.side-link {
+.side-row .side-link {
   flex: 1;
+  min-width: 0;
+}
+
+.side-link {
+  flex: 0 0 auto;
   display: flex;
   align-items: center;
   min-height: 42px;
