@@ -569,6 +569,12 @@ button {
   object-fit: cover;
 }
 
+/* 문의하기 카드: 인물이 카드 정중앙에 오도록 살짝 확대해 이동 */
+.preview-media-contact img {
+  object-position: center 36%;
+  transform: translateX(-10.2%) scale(1.22);
+}
+
 .preview-body {
   display: flex;
   flex-direction: column;
@@ -2701,36 +2707,6 @@ html.drawer-locked body {
 
 .photo-strip-item:hover img {
   transform: scale(1.04);
-}
-
-.photo-strip-item figcaption {
-  position: absolute;
-  left: 12px;
-  bottom: 12px;
-  display: inline-flex;
-  align-items: center;
-  gap: 7px;
-  padding: 5px 12px 5px 6px;
-  border-radius: 999px;
-  background: rgba(16, 17, 19, 0.6);
-  color: #fff;
-  font-size: 12px;
-  -webkit-backdrop-filter: blur(8px);
-  backdrop-filter: blur(8px);
-  white-space: nowrap;
-}
-
-.photo-strip-item figcaption span {
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  width: 22px;
-  height: 22px;
-  border-radius: 50%;
-  border: 1px solid rgba(255, 255, 255, 0.55);
-  font-size: 9.5px;
-  font-weight: 700;
-  font-variant-numeric: tabular-nums;
 }
 
 .photo-strip-hint {
