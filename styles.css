@@ -2068,30 +2068,28 @@ html.drawer-locked body {
 .sidebar-logo {
   display: flex;
   flex-direction: column;
-  gap: 5px;
+  gap: 6px;
 }
 
+/* 로고: 볼드 SWORLD 워드마크 + 위쪽 가로 검 (인라인 SVG, 패스 외곽선) */
 .sidebar-logo-mark {
-  display: inline-flex;
-  align-items: center;
-  gap: 9px;
-  font-family: "Bodoni Moda", "Hahmlet", serif;
-  font-weight: 700;
-  font-size: 23px;
-  letter-spacing: 0.1em;
+  display: block;
+  width: 170px;
+  max-width: 100%;
+  height: auto;
   color: var(--ink);
+  fill: currentColor;
 }
 
-.sidebar-logo-mark .brand-dot {
-  width: 8px;
-  height: 8px;
+.sidebar-logo-mark .logo-accent {
+  fill: var(--accent, #c44528);
 }
 
 .sidebar-logo-sub {
   font-size: 11px;
   letter-spacing: 0.06em;
   color: var(--ink-subtle);
-  padding-left: 17px;
+  padding-left: 0;
 }
 
 .sidebar-close {
