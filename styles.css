@@ -1363,20 +1363,74 @@ button {
   color: var(--ink-muted);
 }
 
-.team-note {
-  margin-top: 20px;
-  padding: 16px 18px;
-  border-radius: 12px;
-  background: var(--surface-alt);
+/* 팀 스월드 — 기획·영상 파트 */
+.team-parts {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 16px;
+}
+
+@media (min-width: 720px) {
+  .team-parts {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 18px;
+  }
+}
+
+.team-part {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  background: var(--surface);
   border: 1px solid var(--line);
+  border-radius: var(--radius);
+  padding: 22px 22px 24px;
+}
+
+.team-part-label {
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  color: var(--accent);
+}
+
+.team-part-name {
+  font-size: 20px;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+}
+
+.team-part-lead {
+  font-size: 14.5px;
+  font-weight: 600;
+  color: var(--ink);
+}
+
+.team-part-list {
+  list-style: none;
+  margin-top: 4px;
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
   font-size: 13.5px;
-  line-height: 1.7;
+  line-height: 1.62;
   color: var(--ink-muted);
 }
 
-.team-note strong {
-  color: var(--ink);
-  font-weight: 600;
+.team-part-list li {
+  position: relative;
+  padding-left: 12px;
+}
+
+.team-part-list li::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 0.72em;
+  width: 4px;
+  height: 4px;
+  border-radius: 50%;
+  background: var(--accent);
 }
 
 /* ------------------------------------------------------------------ Contact */
@@ -2071,7 +2125,7 @@ html.drawer-locked body {
   gap: 6px;
 }
 
-/* 로고: 볼드 SWORLD 워드마크 + 위쪽 가로 검 (인라인 SVG, 패스 외곽선) */
+/* 로고: 볼드 SWORLD 워드마크 + 위쪽 가로 환도 (인라인 SVG, 패스 외곽선, 단색) */
 .sidebar-logo-mark {
   display: block;
   width: 170px;
@@ -2079,10 +2133,6 @@ html.drawer-locked body {
   height: auto;
   color: var(--ink);
   fill: currentColor;
-}
-
-.sidebar-logo-mark .logo-accent {
-  fill: var(--accent, #c44528);
 }
 
 .sidebar-logo-sub {
@@ -3129,14 +3179,15 @@ html.modal-locked body {
 
 .contact-photo {
   position: relative;
-  margin: 0 0 28px;
+  width: 100%;
+  margin: 0 auto 28px;
   border-radius: 22px;
   overflow: hidden;
   border: 1px solid var(--line);
   background: var(--surface-alt);
   aspect-ratio: 16 / 7;
-  max-height: 360px;
 }
+
 
 .contact-photo img {
   width: 100%;
