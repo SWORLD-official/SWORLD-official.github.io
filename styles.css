@@ -571,7 +571,7 @@ button {
 
 /* 문의하기 카드: 인물이 카드 정중앙에 오도록 살짝 확대해 이동 */
 .preview-media-contact img {
-  object-position: center 36%;
+  object-position: center 30%;
   transform: translateX(-10.2%) scale(1.22);
 }
 
