@@ -917,6 +917,17 @@ button {
   }
 }
 
+.works-photos-team {
+  grid-template-columns: repeat(2, 1fr);
+}
+
+@media (min-width: 720px) {
+  .works-photos-team {
+    grid-template-columns: repeat(4, 1fr);
+    gap: 16px;
+  }
+}
+
 .works-photo {
   position: relative;
   border-radius: 16px;
@@ -939,15 +950,15 @@ button {
   object-fit: cover;
 }
 
-.works-photo .label {
-  position: absolute;
-  left: 12px;
-  bottom: 12px;
-  background: rgba(16, 17, 19, 0.64);
-  color: #fff;
-  font-size: 11.5px;
-  padding: 4px 10px;
-  border-radius: 999px;
+.works-photos-team .works-photo {
+  aspect-ratio: 3 / 4;
+}
+
+@media (min-width: 720px) {
+  .works-photos-team .works-photo {
+    aspect-ratio: 3 / 4;
+    height: auto;
+  }
 }
 
 .list-head {
