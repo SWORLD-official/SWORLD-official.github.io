@@ -569,10 +569,9 @@ button {
   object-fit: cover;
 }
 
-/* 문의하기 카드: 인물이 카드 정중앙에 오도록 확대해 이동 */
+/* 문의하기 카드: 인물이 정중앙에 오도록 크롭한 contact-card.jpg 사용 */
 .preview-media-contact img {
-  object-position: center 24%;
-  transform: translateX(-14.6%) scale(1.35);
+  object-position: center center;
 }
 
 .preview-body {
@@ -914,6 +913,22 @@ button {
   .works-photos {
     grid-template-columns: 1.5fr 1fr;
     gap: 16px;
+  }
+}
+
+.works-photos-invest {
+  grid-template-columns: 1fr;
+}
+
+@media (min-width: 720px) {
+  .works-photos-invest {
+    grid-template-columns: repeat(3, 1fr);
+    gap: 16px;
+  }
+
+  .works-photos-invest .works-photo {
+    height: auto;
+    aspect-ratio: 16 / 9;
   }
 }
 
@@ -2344,145 +2359,15 @@ html.drawer-locked body {
   }
 }
 
-.hero-carousel {
-  position: relative;
+/* 히어로 대표 영상 */
+.hero-video {
   min-width: 0;
 }
 
-.carousel-stage {
-  position: relative;
-}
-
-.carousel-viewport {
-  position: relative;
-  overflow: hidden;
-  aspect-ratio: 4 / 3;
+.hero-film {
+  max-width: none;
   border-radius: 26px;
-  border: 1px solid var(--line);
-  background: var(--surface-alt);
   box-shadow: 0 26px 60px -34px rgba(0, 0, 0, 0.45);
-}
-
-.carousel-track {
-  list-style: none;
-  display: flex;
-  height: 100%;
-  margin: 0;
-  padding: 0;
-  transition: transform 0.55s cubic-bezier(0.4, 0, 0.2, 1);
-  will-change: transform;
-}
-
-.carousel-slide {
-  position: relative;
-  flex: 0 0 100%;
-  width: 100%;
-  height: 100%;
-  margin: 0;
-}
-
-.carousel-slide img {
-  width: 100%;
-  height: 100%;
-  object-fit: cover;
-  display: block;
-  user-select: none;
-  -webkit-user-drag: none;
-}
-
-.carousel-slide.pos-hanbok img {
-  object-position: center 38%;
-}
-
-.carousel-slide.pos-team img {
-  object-position: center 50%;
-}
-
-.carousel-slide.pos-palace img {
-  object-position: center 30%;
-}
-
-.carousel-slide.pos-action img {
-  object-position: center 32%;
-}
-
-.carousel-slide.pos-class img {
-  object-position: center 45%;
-}
-
-.carousel-arrow {
-  position: absolute;
-  top: 50%;
-  z-index: 2;
-  width: 42px;
-  height: 42px;
-  margin-top: -21px;
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  border: none;
-  border-radius: 50%;
-  background: rgba(16, 17, 19, 0.48);
-  color: #fff;
-  cursor: pointer;
-  -webkit-backdrop-filter: blur(8px);
-  backdrop-filter: blur(8px);
-  transition: background 0.15s ease, transform 0.15s ease;
-}
-
-.carousel-arrow:hover,
-.carousel-arrow:focus-visible {
-  background: rgba(16, 17, 19, 0.78);
-}
-
-.carousel-arrow:active {
-  transform: scale(0.94);
-}
-
-.carousel-arrow svg {
-  width: 18px;
-  height: 18px;
-  fill: none;
-  stroke: currentColor;
-  stroke-width: 2.2;
-  stroke-linecap: round;
-  stroke-linejoin: round;
-}
-
-.carousel-prev {
-  left: 14px;
-}
-
-.carousel-next {
-  right: 14px;
-}
-
-.carousel-dots {
-  display: flex;
-  justify-content: center;
-  align-items: center;
-  gap: 8px;
-  margin-top: 16px;
-}
-
-.carousel-dot {
-  width: 8px;
-  height: 8px;
-  padding: 0;
-  border: none;
-  border-radius: 999px;
-  background: var(--line-strong);
-  cursor: pointer;
-  transition: width 0.22s ease, background 0.22s ease;
-}
-
-.carousel-dot:hover {
-  background: var(--ink-subtle);
-}
-
-.carousel-dot.is-active {
-  width: 26px;
-  background: var(--accent);
 }
 
 /* ------------------------------------------------------------------ Home notice preview */
@@ -2588,8 +2473,8 @@ html.drawer-locked body {
 .photo-strip-item {
   position: relative;
   flex: 0 0 auto;
-  width: min(76vw, 296px);
-  aspect-ratio: 3 / 4;
+  width: min(80vw, 340px);
+  aspect-ratio: 3 / 2;
   margin: 0;
   border-radius: 20px;
   overflow: hidden;
@@ -2600,7 +2485,7 @@ html.drawer-locked body {
 
 @media (min-width: 768px) {
   .photo-strip-item {
-    width: 318px;
+    width: 400px;
   }
 }
 
@@ -2916,6 +2801,32 @@ html.drawer-locked body {
   margin-top: 14px;
   font-size: 12.5px;
   color: var(--ink-subtle);
+}
+
+/* 공지 상세 모달 — 법적 공지 카드뉴스 */
+.notice-legal-cards {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 10px;
+  margin: 16px 0 6px;
+}
+
+.notice-legal-cards figure {
+  margin: 0;
+  border-radius: 12px;
+  overflow: hidden;
+  border: 1px solid var(--line);
+  background: #111;
+}
+
+.notice-legal-cards figure:first-child {
+  grid-column: 1 / -1;
+}
+
+.notice-legal-cards img {
+  display: block;
+  width: 100%;
+  height: auto;
 }
 
 html.modal-locked,

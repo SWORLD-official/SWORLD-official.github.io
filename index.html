@@ -19,7 +19,7 @@
   <meta name="twitter:title" content="SWORLD 스월드 | 검무 퍼포먼스 · 아카데미" />
   <meta name="twitter:description" content="검무 공연·검무 레슨·원데이 클래스 — 한국의 곡선을 검의 직선으로 재해석하는 검무 퍼포먼스 팀 SWORLD(스월드)." />
   <meta name="twitter:image" content="https://sworld-official.github.io/team-group-pose.jpg" />
-  <link rel="stylesheet" href="styles.css?v=20261224g" />
+  <link rel="stylesheet" href="styles.css?v=20261224h" />
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -132,7 +132,7 @@
     <section class="hero">
       <div class="container hero-grid">
         <div class="hero-copy">
-          <p class="eyebrow">한국의 곡선을 검의 직선으로 · SWORLD STUDIO</p>
+          <p class="eyebrow">한국의 곡선을 검의 직선으로 · SWORLD</p>
           <h1>한국의 곡선을,<br /><span class="accent">검의 직선으로.</span></h1>
           <p class="hero-lead">
             <strong>검을 든 순간, 당신의 새로운 세계가 시작된다.</strong><br />
@@ -145,36 +145,17 @@
           </div>
         </div>
 
-        <!-- 히어로 화보 슬라이더 -->
-        <div class="hero-carousel" id="hero-carousel" role="region" aria-roledescription="carousel" aria-label="SWORLD 화보 슬라이더">
-          <div class="carousel-stage">
-            <div class="carousel-viewport">
-              <ul class="carousel-track">
-                <li class="carousel-slide pos-hanbok" aria-label="1 / 5">
-                  <img src="sohyeon-hanbok.jpg" alt="한복 차림으로 검을 높이 든 스월드 소현 대표" width="800" height="800" fetchpriority="high" decoding="async" />
-                </li>
-                <li class="carousel-slide pos-team" aria-label="2 / 5">
-                  <img src="team-group-pose.jpg" alt="야외에서 검을 맞대고 단체 검무를 펼치는 스월드" width="1600" height="900" decoding="async" />
-                </li>
-                <li class="carousel-slide pos-palace" aria-label="3 / 5">
-                  <img src="palace-snow.jpg" alt="눈 내린 궁궐에서 한복을 입고 검을 든 스월드" width="1280" height="1600" decoding="async" />
-                </li>
-                <li class="carousel-slide pos-action" aria-label="4 / 5">
-                  <img src="sohyeon-action.jpg" alt="두 자루의 검을 엇갈아 든 스월드 소현 대표" width="800" height="800" decoding="async" />
-                </li>
-                <li class="carousel-slide pos-class" aria-label="5 / 5">
-                  <img src="class-outdoor-top.jpg" alt="한복을 입고 검을 든 스월드 수업 현장" width="739" height="369" decoding="async" />
-                </li>
-              </ul>
-            </div>
-            <button type="button" class="carousel-arrow carousel-prev" aria-label="이전 화보">
-              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg>
-            </button>
-            <button type="button" class="carousel-arrow carousel-next" aria-label="다음 화보">
-              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg>
-            </button>
+        <!-- 히어로 대표 영상 -->
+        <div class="hero-video">
+          <div class="film-frame hero-film">
+            <iframe
+              src="https://www.youtube.com/embed/7fou4oqyJhU?rel=0&playsinline=1"
+              title="SWORLD 검무 대표 영상"
+              loading="lazy"
+              allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+              allowfullscreen>
+            </iframe>
           </div>
-          <div class="carousel-dots" aria-label="화보 선택"></div>
         </div>
       </div>
     </section>
@@ -279,14 +260,14 @@
             <div class="preview-body">
               <span class="preview-k">TEAM</span>
               <h3 class="preview-title">팀 스월드</h3>
-              <p class="preview-desc">대표 소현, 성준용 무예감독, 그리고 아티스트·강사·공연단.</p>
+              <p class="preview-desc">대표 소현, 성준용 무예감독, 그리고 아티스트·강사·공연.</p>
               <span class="preview-more">팀 스월드 보기 →</span>
             </div>
           </a>
 
           <a href="contact.html" class="preview-card">
             <div class="preview-media preview-media-contact">
-              <img src="hero.jpg" alt="스튜디오에서 두 자루의 검을 든 스월드 소현 대표" width="1200" height="951" loading="lazy" />
+              <img src="contact-card.jpg" alt="스튜디오에서 두 자루의 검을 든 스월드 소현 대표" width="960" height="540" loading="lazy" />
             </div>
             <div class="preview-body">
               <span class="preview-k">CONTACT</span>
@@ -331,25 +312,6 @@
       </div>
     </section>
 
-    <!-- Film -->
-    <section class="section">
-      <div class="container">
-        <div class="section-head">
-          <div class="section-label">SWORLD FILM</div>
-          <h2 class="section-title">스월드 대표 영상</h2>
-        </div>
-        <div class="film-frame">
-          <iframe
-            src="https://www.youtube.com/embed/7fou4oqyJhU?rel=0&playsinline=1"
-            title="SWORLD 검무 대표 영상"
-            loading="lazy"
-            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-            allowfullscreen>
-          </iframe>
-        </div>
-      </div>
-    </section>
-
     <!-- Photo gallery strip -->
     <section class="section gallery-section">
       <div class="container">
@@ -361,31 +323,28 @@
       </div>
       <div class="photo-strip" aria-label="스월드 화보 갤러리" tabindex="0">
         <figure class="photo-strip-item">
-          <img src="hero-brand.jpg" alt="스튜디오에서 검을 든 스월드 퍼포머" loading="lazy" style="object-position: center 32%;" />
+          <img src="invest-korea-opening.jpg" alt="2026 KOREA NIGHT 무대의 스월드 오프닝 무대" loading="lazy" style="object-position: center 45%;" />
+        </figure>
+        <figure class="photo-strip-item">
+          <img src="invest-korea-geommu.jpg" alt="Invest KOREA Summit 2026 무대에서 펼치는 스월드 5인 검무" loading="lazy" style="object-position: center 40%;" />
+        </figure>
+        <figure class="photo-strip-item">
+          <img src="invest-korea-duel.jpg" alt="Invest KOREA Summit 2026 무대의 스월드 2인 검무" loading="lazy" style="object-position: center 45%;" />
+        </figure>
+        <figure class="photo-strip-item">
+          <img src="team-group-pose.jpg" alt="야외에서 펼치는 스월드 단체 검무" loading="lazy" style="object-position: center 50%;" />
+        </figure>
+        <figure class="photo-strip-item">
+          <img src="team-studio.jpg" alt="스튜디오에서 검을 든 스월드 팀" loading="lazy" style="object-position: center 45%;" />
         </figure>
         <figure class="photo-strip-item">
           <img src="team-photo.jpg" alt="들판에서 검을 든 스월드 팀 단체사진" loading="lazy" style="object-position: center 45%;" />
         </figure>
         <figure class="photo-strip-item">
-          <img src="team-group-pose.jpg" alt="야외에서 펼치는 스월드 단체 검무" loading="lazy" />
+          <img src="class-foreigner.jpg" alt="실내에서 진행된 외국인 검무 수업" loading="lazy" style="object-position: center 50%;" />
         </figure>
         <figure class="photo-strip-item">
-          <img src="team-formation.jpg" alt="스튜디오에서 검을 나란히 든 스월드 팀" loading="lazy" />
-        </figure>
-        <figure class="photo-strip-item">
-          <img src="team-lineup.jpg" alt="스튜디오에서 검을 든 스월드 팀 단체 화보" loading="lazy" />
-        </figure>
-        <figure class="photo-strip-item">
-          <img src="team-hanbok.jpg" alt="매화 배경 앞에서 검을 든 스월드 팀" loading="lazy" />
-        </figure>
-        <figure class="photo-strip-item">
-          <img src="palace-snow.jpg" alt="눈 내린 궁궐에서 검을 든 스월드" loading="lazy" style="object-position: center 35%;" />
-        </figure>
-        <figure class="photo-strip-item">
-          <img src="sohyeon-hanbok.jpg" alt="한복 차림으로 검을 높이 든 스월드 소현 대표" loading="lazy" style="object-position: center 35%;" />
-        </figure>
-        <figure class="photo-strip-item">
-          <img src="class-foreigner.jpg" alt="실내에서 진행된 외국인 검무 수업" loading="lazy" />
+          <img src="class-outdoor-top.jpg" alt="한복을 입고 검을 든 스월드 수업 현장" loading="lazy" style="object-position: center 45%;" />
         </figure>
       </div>
       <p class="photo-strip-hint">← 카드를 좌우로 넘겨 보세요 →</p>
@@ -536,6 +495,6 @@
     </a>
   </div>
 
-  <script src="site.js?v=20261224b" defer></script>
+  <script src="site.js?v=20261224c" defer></script>
 </body>
 </html>

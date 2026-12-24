@@ -317,7 +317,7 @@
      비밀번호는 서버(Apps Script)에서만 확인하고 목록 응답에 포함되지 않는다.
      ------------------------------------------------------------------ */
   if (boardSectionEl) {
-    var BOARD_API_URL = ''; /* 배포 후 Google Apps Script 웹앱 /exec 주소 */
+    var BOARD_API_URL = 'https://script.google.com/macros/s/AKfycbypvM8juLgQo-09NPne-iakMJuUrIksB7HNDbgRaaVxw-L6jRJRiYyr-BgVQfLLqC5w7g/exec';
     var boardList = document.getElementById('board-list');
     var boardForm = document.getElementById('board-form');
     var boardWriteToggle = document.getElementById('board-write-toggle');
