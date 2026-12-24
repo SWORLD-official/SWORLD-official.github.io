@@ -3243,6 +3243,27 @@ html.modal-locked body {
   color: var(--ink-subtle);
 }
 
+/* 수업 안내 페이지 Q&A */
+.class-faq {
+  margin-top: 60px;
+}
+
+.class-faq .section-head {
+  margin-bottom: 18px;
+}
+
+.class-faq-more {
+  margin-top: 20px;
+  font-size: 13.5px;
+  font-weight: 600;
+  color: var(--ink-muted);
+}
+
+.class-faq-more a:hover,
+.class-faq-more a:focus-visible {
+  color: var(--accent);
+}
+
 /* ------------------------------------------------------------------ Sub-page photo tweaks */
 .gallery.gallery-lg {
   grid-template-columns: repeat(2, minmax(0, 1fr));
