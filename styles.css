@@ -3176,6 +3176,19 @@ html.modal-locked body {
   margin-bottom: 0;
 }
 
+.faq-a-body ul {
+  margin: 2px 0 10px;
+  padding-left: 18px;
+}
+
+.faq-a-body li {
+  margin-bottom: 4px;
+}
+
+.faq-a-body li:last-child {
+  margin-bottom: 0;
+}
+
 .faq-a-body a {
   color: var(--accent);
   font-weight: 600;
