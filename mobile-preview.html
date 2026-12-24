@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8" />
+  <meta name="robots" content="noindex, nofollow" />
+  <title>Mobile preview (temp)</title>
+  <style>
+    html, body { margin: 0; padding: 0; background: #dfe1e6; }
+    #wrap { display: flex; gap: 24px; padding: 24px; align-items: flex-start; }
+    .phone { width: 390px; flex: none; border-radius: 22px; overflow: hidden; border: 1px solid #9aa0a6; background: #fff; box-shadow: 0 10px 30px rgba(0,0,0,.18); }
+    .phone iframe { display: block; width: 390px; height: 845px; border: 0; }
+  </style>
+</head>
+<body>
+  <div id="wrap"></div>
+  <script>
+    var params = new URLSearchParams(location.search);
+    var pages = params.getAll('p');
+    var drawer = params.get('drawer') === '1';
+    var dark = params.get('dark') === '1';
+    var DARK_VARS = ':root{--bg:#0f1012;--surface:#16171a;--surface-alt:#1d1f23;--ink:#f3f2ee;--ink-muted:#b0b0b8;--ink-subtle:#7c7c85;--line:rgba(243,242,238,.11);--line-strong:rgba(243,242,238,.22);--accent:#ea6a38;--accent-soft:rgba(234,106,56,.14);--btn-bg:#f3f2ee;--btn-fg:#101113;}';
+    pages.forEach(function (p) {
+      var d = document.createElement('div');
+      d.className = 'phone';
+      var f = document.createElement('iframe');
+      f.src = p;
+      f.title = p;
+      f.addEventListener('load', function () {
+        try {
+          if (dark) {
+            var s = f.contentDocument.createElement('style');
+            s.textContent = DARK_VARS;
+            f.contentDocument.head.appendChild(s);
+          }
+          var b = f.contentDocument.getElementById('booking-popup-close');
+          if (b) b.click();
+          if (drawer) {
+            var t = f.contentDocument.getElementById('menu-toggle');
+            if (t) t.click();
+          }
+        } catch (e) {}
+      });
+      d.appendChild(f);
+      document.getElementById('wrap').appendChild(d);
+    });
+  </script>
+</body>
+</html>
