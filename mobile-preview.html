@@ -25,6 +25,9 @@
       f.title = p;
       f.addEventListener('load', function () {
         try {
+          var st = f.contentDocument.createElement('style');
+          st.textContent = 'html{scrollbar-width:none}::-webkit-scrollbar{width:0;height:0;display:none}';
+          f.contentDocument.head.appendChild(st);
           var b = f.contentDocument.getElementById('booking-popup-close');
           if (b) b.click();
           var sc = params.get('scroll');
