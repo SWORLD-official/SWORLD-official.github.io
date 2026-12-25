@@ -1343,6 +1343,7 @@ button {
 .team-grid {
   display: grid;
   grid-template-columns: 1fr;
+  align-items: start;
   gap: 16px;
 }
 
