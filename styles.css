@@ -2211,7 +2211,7 @@ html.drawer-locked body {
   gap: 6px;
 }
 
-/* 로고: 원본 SWORLD 로고 (배경만 투명 처리한 PNG, 400x136) */
+/* 로고: 원본 SWORLD 로고 (배경만 투명 처리한 PNG, 400x136). 다크 모드는 sworld-logo-dark.png로 교체(<picture>) */
 .sidebar-logo-mark {
   display: block;
   width: 176px;
@@ -2232,26 +2232,6 @@ html.drawer-locked body {
   height: 30px;
   width: auto;
   max-width: 100%;
-}
-
-/* 다크 모드: 차콜 글씨가 어두운 배경에 묻히지 않도록 로고에만 밝은 플레이트 */
-@media (prefers-color-scheme: dark) {
-  .sidebar-logo-mark {
-    box-sizing: content-box;
-    width: 156px;
-    max-width: calc(100% - 20px);
-    padding: 8px 10px;
-    border-radius: 10px;
-    background: #f4f0ea;
-  }
-
-  .mobile-bar .brand-mark img {
-    box-sizing: content-box;
-    height: 24px;
-    padding: 4px 8px;
-    border-radius: 8px;
-    background: #f4f0ea;
-  }
 }
 
 .sidebar-close {
